@@ -14,6 +14,7 @@ ifdef::env-github[]
 endif::[]
 
 image:https://img.shields.io/badge/license-ASF2-blue.svg["Apache License 2",link="https://www.apache.org/licenses/LICENSE-2.0.txt"]
+image:https://img.shields.io/maven-central/v/dev.abstraction4j.router/abstraction4j-router-core.svg?label=Maven%20Central["Maven Central",link="https://central.sonatype.com/namespace/dev.abstraction4j.router"]
 
 Abstraction4j Router keeps "which implementation should handle this call?" logic out of your business code.
 You describe the abstraction as an interface, write one implementation per variant, and supply a small _finder_ that picks the right implementation for each call.
