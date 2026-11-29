@@ -1,3 +1,5 @@
+description = "Abstraction4j Router routers built on Spring AOP, with @EnableSpringAbstraction to register a router for every finder bean"
+
 dependencies {
     api(project(":abstraction4j-router-core"))
 

@@ -1,3 +1,5 @@
+description = "Spring Boot starter for Abstraction4j Router"
+
 // Starter with no code of its own: one dependency that brings in the auto-configuration
 // and Spring Boot.
 

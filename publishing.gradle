@@ -28,7 +28,8 @@ publishing {
             }
             pom {
                 name = project.name
-                description = project.description
+                // Read lazily: each module sets its description after this script is applied.
+                description = provider { project.description }
                 url = projectUrl
                 licenses {
                     license {
