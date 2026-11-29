@@ -1,3 +1,5 @@
+description = "Spring Boot auto-configuration for Abstraction4j Router"
+
 dependencies {
     api(project(":abstraction4j-router-core"))
     api(project(":abstraction4j-router-spring"))
