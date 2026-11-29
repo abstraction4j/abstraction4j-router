@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"dev.abstraction4j.router.springboot.autoconfigure","l":"AbstractionRouterAutoConfiguration"},{"l":"All Classes and Interfaces","u":"allclasses-index.html"}];updateSearchResults();

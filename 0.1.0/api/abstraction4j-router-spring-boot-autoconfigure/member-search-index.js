@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"dev.abstraction4j.router.springboot.autoconfigure","c":"AbstractionRouterAutoConfiguration","l":"AbstractionRouterAutoConfiguration()","u":"%3Cinit%3E()"}];updateSearchResults();

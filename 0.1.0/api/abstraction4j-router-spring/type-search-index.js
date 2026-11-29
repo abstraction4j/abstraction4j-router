@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"dev.abstraction4j.router.spring","l":"DisableRouter"},{"p":"dev.abstraction4j.router.spring","l":"EnableSpringAbstraction"},{"p":"dev.abstraction4j.router.spring","l":"SpringAbstractionRouters"}];updateSearchResults();

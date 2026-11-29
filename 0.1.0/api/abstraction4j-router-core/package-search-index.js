@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"dev.abstraction4j.router.core","l":"dev.abstraction4j.router.core"}];updateSearchResults();
