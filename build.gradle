@@ -14,7 +14,7 @@ plugins {
 }
 
 allprojects {
-    version = version == "unspecified" ? "0.1.0-SNAPSHOT" : version
+    version = version == "unspecified" ? "0.2.0-SNAPSHOT" : version
     group = "dev.abstraction4j.router"
     description = "Abstraction4j router routes calls on an interface to the right implementation at runtime"
 
